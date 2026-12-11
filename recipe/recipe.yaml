@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: niquests
-  version: 3.21.3
+  version: "3.21.5"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/niquests-${{ version }}.tar.gz
-  sha256: 6fd476cd2612da6690df6162bb4f314970695bc32ccb68033208d390bb1ac679
+  sha256: 3304d0a0ef31502549f1eaef10d2687ec50bf99281f8dfc1ef428fdcc191b787
 
 build:
   number: 0
